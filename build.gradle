@@ -28,7 +28,7 @@ dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-    // Minecraft 26.4 ships deobfuscated, so mod dependencies need no remapping and are declared
+    // Minecraft 26.4.1 ships deobfuscated, so mod dependencies need no remapping and are declared
     // like regular dependencies. Mod Menu bundles the Fabric API modules it needs as nested
     // (Jar-in-Jar) libraries, so those transitive modules are excluded here.
     implementation("com.terraformersmc:modmenu:${project.modmenu_version}") {
